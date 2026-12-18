@@ -1,4 +1,4 @@
 interface:
   display_name: "鱼导skill"
-  short_description: "问一句“鱼导你怎么看”，让鱼导翻翻你刚才到底怎么用的 AI。"
-  default_prompt: "用 $yudao-skill 点评刚才这段对话。鱼导你怎么看？"
+  short_description: "装好后照常聊几轮，想起鱼导的时候，问一句“鱼导你怎么看”。"
+  default_prompt: "$yudao-skill 鱼导你怎么看？"
