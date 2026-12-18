@@ -1,0 +1,4 @@
+interface:
+  display_name: "鱼导skill"
+  short_description: "问一句“鱼导你怎么看”，让鱼导翻翻你刚才到底怎么用的 AI。"
+  default_prompt: "用 $yudao-skill 点评刚才这段对话。鱼导你怎么看？"
